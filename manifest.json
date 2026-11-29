@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "vgasparovic.gameoflife",
+  "name": "Life Clock",
+  "version": "1.0.0",
+  "author": "Veli Gasparovic",
+  "license": "MIT",
+  "description": "Game of Life desktop background that stamps the time into the grid every 10 seconds and lets it evolve (port of the led64 Arduino sketch).",
+  "kinds": ["service"],
+  "entryPoints": { "service": "LifeClock.qml" }
+}
